@@ -4,7 +4,7 @@ description: This skill should be used when the user asks to "fix my prompt", "c
 version: 1.0.0
 ---
 
-<!-- © 2026 VGX Global Consulting (OPC) Pvt Ltd. All rights reserved. -->
+<!-- Copyright (c) 2026 VGX Consulting. All rights reserved. -->
 
 # vgx-pfix — VGX Prompt Fix
 

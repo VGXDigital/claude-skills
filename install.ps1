@@ -1,4 +1,4 @@
-# (c) 2026 VGX Global Consulting (OPC) Pvt Ltd. All rights reserved.
+# Copyright (c) 2026 VGX Consulting. All rights reserved.
 # install.ps1 - install VGX Claude Code skills into ~/.claude/skills/
 # Fetches each skill file directly from GitHub. No git binary or clone required.
 

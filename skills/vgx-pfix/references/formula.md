@@ -1,6 +1,6 @@
 # VGX Prompt Formula Reference
 
-<!-- © 2026 VGX Global Consulting (OPC) Pvt Ltd. All rights reserved. -->
+<!-- Copyright (c) 2026 VGX Consulting. All rights reserved. -->
 
 ## The 5-Part Formula
 

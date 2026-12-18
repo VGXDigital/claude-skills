@@ -1,4 +1,4 @@
-# (c) 2026 VGX Global Consulting (OPC) Pvt Ltd. All rights reserved.
+# Copyright (c) 2026 VGX Consulting. All rights reserved.
 name: Build skill zips
 
 on:
